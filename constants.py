@@ -100,3 +100,11 @@ CHART_LAYOUT_DEFAULTS: dict = dict(
         ),
     ),
 )
+
+ABOUT_TEXT = """
+The Governance Operations Analytics Tool (GoAT) allows for targeted searches in core fields of the World Bank’s three operation types. These encompass Development Policy Operations (DPO), Investment Project Lending (IPL), and Program for Results (PfoR). Clusters of keywords can be mapped to a particular thematic cluster of terms, for example, focused on Public Investment Management (PIM), public asset management (PAM), or State-Owned Enterprises (SOEs). The identified operations can also be an asset for the level of climate co-benefits (CCBs). GoAT also allows users to modify their thematic cluster of terms and vary the document sections considered in searches (e.g., PDOs and/or indicators or prior actions in DPOs). 
+
+The GoAT tool is being operated and maintained by the World Bank’s Global Community of Practice (CoP) for Public Infrastructure Investments and Asset Governance (PIIAG) (P179442). To the extent enabled by the World Bank’s public and internal data resources, the GoAT aims to provide a real-time view of the current state of Bank operations. These include Board Approved operations and upstream operations before Board approval (i.e., Concept and Appraisal). The GoAT initiative also progressively demonstrates how generative AI can be applied to a subset of relevant project information (e.g., all World Bank projects with a substantive focus on Public Asset Governance or a sub-type thereof).   
+
+The GoAT tool provides interfaces for both general and more data science-oriented users. The public version of GoAT offers a user-friendly interface. The GoAT tool was developed to demonstrate the power of Web Applications and Interactive Development Interface (IDE) codebooks as applied to gleaning operational intelligence from public investment financing data. In line with the World Bank’s commitment to public investment financing transparency, the recent GoAT interfaces in Table 1 have focused on leveraging openly accessible data through the World Bank’s Data Catalogue, mainly as implemented by Application Programming Interfaces (APIs). Where specific data is not yet available via public APIs, and/or is for official use only, the GoAT interfaces are deployed for official/internal access only.
+"""

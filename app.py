@@ -25,7 +25,7 @@ import dash
 from dash import dcc, html, Input, Output, State, dash_table
 import dash_bootstrap_components as dbc
 
-from constants import APP_TITLE
+from constants import ABOUT_TEXT, APP_TITLE
 from queries import QueryService
 from utils import (
     build_project_status_chart,
@@ -78,9 +78,8 @@ _SIDEBAR_STYLE = {
 _FILTER_LABEL = {
     "color":          _TEXT_MUTED,
     "fontSize":       "11px",
-    "fontWeight":     "600",
+    # "fontWeight":     "600",
     "letterSpacing":  "0.06em",
-    "textTransform":  "uppercase",
     "marginBottom":   "6px",
     "display":        "block",
 }
@@ -93,7 +92,7 @@ _MAIN_TAB  = {
     "border":           "none",
     "borderBottom":     f"2px solid transparent",
     "padding":          "14px 24px",
-    "fontFamily":       "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontFamily":       "Fira Sans",
     "fontSize":         "15px",
 }
 _MAIN_TAB_SEL = {
@@ -109,7 +108,7 @@ _CHART_TAB  = {
     "border":           "none",
     "borderBottom":     f"2px solid transparent",
     "padding":          "10px 18px",
-    "fontFamily":       "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontFamily":       "Fira Sans",
     "fontSize":         "13px",
 }
 _CHART_TAB_SEL = {
@@ -123,7 +122,7 @@ _TABLE_CELL = {
     "backgroundColor": _BG_CARD,
     "color":           _TEXT_SEC,
     "border":          f"1px solid {_BORDER}",
-    "fontFamily":      "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontFamily":      "Fira Sans",
     "fontSize":        "12px",
     "padding":         "8px 12px",
     "textAlign":       "left",
@@ -299,7 +298,6 @@ def _dashboard_content() -> html.Div:
                                     "color":    _TEXT_MUTED,
                                     "fontSize": "13px",
                                     "display":  "block",
-                                    "fontWeight": "500",
                                 },
                             ),
                             html.H2(
@@ -308,10 +306,10 @@ def _dashboard_content() -> html.Div:
                                 style={
                                     "color":      _TEXT_PRI,
                                     "fontSize":   "44px",
-                                    "fontWeight": "700",
+                                    # "fontWeight": "700",
                                     "margin":     "4px 0 0",
                                     "lineHeight": "1",
-                                    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+                                    "fontFamily": "Fira Sans",
                                 },
                             ),
                         ],
@@ -393,7 +391,7 @@ app.layout = html.Div(
     style={
         "backgroundColor": _BG_ROOT,
         "minHeight":       "100vh",
-        "fontFamily":      "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontFamily":      "Fira Sans",
     },
     children=[
 
@@ -416,15 +414,16 @@ app.layout = html.Div(
                     style={"display": "flex", "alignItems": "center", "gap": "14px"},
                     children=[
                         html.Img(
-                            src="/goat_src/Logo.png",
-                            style={"height": "48px", "width": "48px"},
+                            src="/assets/Logo.png",
+                            style={"height": "55px", "width": "55px"},
                         ),
                         html.H1(
                             APP_TITLE,
                             style={
                                 "color":         _TEXT_PRI,
-                                "fontSize":      "20px",
+                                "fontSize":      "35px",
                                 "fontWeight":    "700",
+                                "fontFamily":    "Fira Sans",
                                 "margin":        "0",
                                 "letterSpacing": "-0.01em",
                             },
@@ -508,14 +507,7 @@ app.layout = html.Div(
                                             style={"color": _TEXT_PRI, "marginBottom": "20px"},
                                         ),
                                         # ── Replace with the full GoAT description ──
-                                        html.P(
-                                            """Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                                            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                                            nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-                                            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                                            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                                            culpa qui officia deserunt mollit anim id est laborum."""
+                                        html.P(ABOUT_TEXT
                                         ),
                                     ],
                                 )
