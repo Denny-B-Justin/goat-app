@@ -1,0 +1,20 @@
+# ── GoAT — Python dependencies ───────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+ 
+# Dash + components
+dash
+dash-bootstrap-components
+databricks-sql-connector>=3.3.0
+databricks-sdk>=0.28.0
+
+
+pandas
+plotly
+folium
+
+flask-login
+python-dotenv
+bcrypt
+
+gunicorn>=21.2.0
+ 

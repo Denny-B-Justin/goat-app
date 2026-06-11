@@ -1,0 +1,202 @@
+/*
+ * GoAT — Governance Operations Analytics Tool
+ * Custom CSS served from the Dash assets/ folder.
+ *
+ * Covers:
+ *   • Global dark body background
+ *   • dcc.Dropdown dark theme + red multi-value pills (matching screenshots)
+ *   • Scrollbar styling
+ *   • Minor spacing helpers
+ */
+
+/* ── Global ──────────────────────────────────────────────────────────────── */
+
+body,
+html {
+    background-color: #141414 !important;
+    color: #CBD5E0;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+/* ── dcc.Dropdown — dark control background ──────────────────────────────── */
+
+.Select-control {
+    background-color: #252525 !important;
+    border: 1px solid #3a3a3a !important;
+    border-radius: 6px !important;
+    color: #CBD5E0 !important;
+    min-height: 38px !important;
+}
+
+.Select.is-open > .Select-control,
+.Select.is-focused > .Select-control {
+    border-color: #E63946 !important;
+    box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.15) !important;
+}
+
+/* Placeholder text */
+.Select-placeholder {
+    color: #718096 !important;
+    font-size: 13px;
+}
+
+/* Typed search input inside dropdown */
+.Select-input > input {
+    color: #CBD5E0 !important;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+/* Arrow chevron */
+.Select-arrow-zone .Select-arrow {
+    border-top-color: #718096 !important;
+}
+.Select.is-open .Select-arrow-zone .Select-arrow {
+    border-bottom-color: #E63946 !important;
+}
+
+/* Clear "×" button */
+.Select-clear-zone {
+    color: #A0AEC0 !important;
+}
+.Select-clear-zone:hover {
+    color: #E63946 !important;
+}
+
+/* ── dcc.Dropdown — dropdown menu ────────────────────────────────────────── */
+
+.Select-menu-outer {
+    background-color: #252525 !important;
+    border: 1px solid #3a3a3a !important;
+    border-top: none !important;
+    border-radius: 0 0 6px 6px !important;
+    z-index: 9999 !important;
+}
+
+.VirtualizedSelectOption {
+    color: #CBD5E0 !important;
+    font-size: 13px;
+    padding: 8px 12px !important;
+}
+
+.VirtualizedSelectFocusedOption {
+    background-color: #2d2d2d !important;
+    color: #FFFFFF !important;
+}
+
+.VirtualizedSelectSelectedOption {
+    background-color: rgba(230, 57, 70, 0.15) !important;
+    color: #E63946 !important;
+    font-weight: 500;
+}
+
+.VirtualizedSelectDisabledOption {
+    color: #4a5568 !important;
+}
+
+/* ── dcc.Dropdown — multi-value red pills ────────────────────────────────── */
+/*
+ * These rules style the selected-item tags to match the red pill look
+ * shown in the Streamlit screenshots.
+ */
+
+.Select-multi-value-wrapper .Select-value {
+    background-color: #E63946 !important;
+    border: 1px solid #C0392B !important;
+    border-radius: 4px !important;
+    color: #FFFFFF !important;
+    margin: 2px 4px 2px 0 !important;
+    line-height: 1.4;
+}
+
+.Select-multi-value-wrapper .Select-value-label {
+    color: #FFFFFF !important;
+    font-size: 12px !important;
+    font-weight: 500;
+    padding: 2px 6px !important;
+}
+
+.Select-multi-value-wrapper .Select-value-icon {
+    color: rgba(255, 255, 255, 0.75) !important;
+    border-right: 1px solid #C0392B !important;
+    padding: 2px 5px !important;
+    border-radius: 4px 0 0 4px !important;
+}
+
+.Select-multi-value-wrapper .Select-value-icon:hover {
+    background-color: #C0392B !important;
+    color: #FFFFFF !important;
+}
+
+/* ── DataTable — override Bootstrap DARKLY residuals ─────────────────────── */
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td,
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* Filter row inputs */
+.dash-filter input {
+    background-color: #252525 !important;
+    color: #CBD5E0 !important;
+    border: 1px solid #3a3a3a !important;
+    border-radius: 4px !important;
+    font-size: 12px;
+}
+
+.dash-filter input:focus {
+    border-color: #E63946 !important;
+    outline: none;
+}
+
+/* ── Plotly modebar ───────────────────────────────────────────────────────── */
+
+.modebar {
+    background-color: transparent !important;
+}
+
+.modebar-btn path {
+    fill: #718096 !important;
+}
+
+.modebar-btn:hover path {
+    fill: #E63946 !important;
+}
+
+/* ── Custom scrollbars (webkit) ──────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1e1e1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3a3a3a;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #E63946;
+}
+
+/* ── dcc.Tabs — remove default Bootstrap/DARKLY borders ─────────────────── */
+
+.tab-content {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.nav-tabs {
+    border-bottom: none !important;
+}
+
+/* ── dcc.Loading spinner positioning ─────────────────────────────────────── */
+
+._dash-loading {
+    margin: auto;
+}
